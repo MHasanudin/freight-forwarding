@@ -93,13 +93,13 @@ class FinancialPerformanceChart extends ChartWidget
 
         $parts = [];
         if ($canViewInvoices) {
-            $parts[] = 'Invoiced: AED '.number_format($aggregates['total_invoiced'], 2);
+            $parts[] = 'Invoiced: IDR '.number_format($aggregates['total_invoiced'], 2);
         }
         if ($canViewPayables) {
-            $parts[] = 'Payables: AED '.number_format($aggregates['total_payables'], 2);
+            $parts[] = 'Payables: IDR '.number_format($aggregates['total_payables'], 2);
         }
         if ($canViewInvoices && $canViewPayables) {
-            $parts[] = 'Net Margin: AED '.number_format($aggregates['total_net'], 2);
+            $parts[] = 'Net Margin: IDR '.number_format($aggregates['total_net'], 2);
         }
 
         return "{$filterLabel} • ".implode(' | ', $parts);

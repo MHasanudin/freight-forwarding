@@ -83,7 +83,7 @@ class ExecutiveKpiOverview extends BaseWidget
 
         $sparkline = $this->getRevenueSparkline();
 
-        $stat = Stat::make('Revenue (YTD)', 'AED '.number_format($revenueYtd, 2))
+        $stat = Stat::make('Revenue (YTD)', 'IDR '.number_format($revenueYtd, 2))
             ->description("{$currentYear} billed revenue")
             ->descriptionIcon('heroicon-m-arrow-trending-up')
             ->color('success')
@@ -132,7 +132,7 @@ class ExecutiveKpiOverview extends BaseWidget
 
         $sparkline = $this->getReceivablesSparkline();
 
-        $stat = Stat::make('Outstanding Receivables', 'AED '.number_format($outstandingTotal, 2))
+        $stat = Stat::make('Outstanding Receivables', 'IDR '.number_format($outstandingTotal, 2))
             ->description($description)
             ->descriptionIcon($icon)
             ->color($color)

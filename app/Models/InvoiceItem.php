@@ -88,11 +88,11 @@ class InvoiceItem extends Model
             TextInput::make('amount')
                 ->required()
                 ->numeric()
-                ->suffix('AED')
+                ->suffix('IDR')
                 ->inputMode('decimal'),
             TextInput::make('vat')
                 ->numeric()
-                ->suffix('AED')
+                ->suffix('IDR')
                 ->default(0),
         ];
     }
@@ -110,11 +110,11 @@ class InvoiceItem extends Model
                 ->sortable(),
             TextColumn::make('amount')
                 ->numeric(decimalPlaces: 2)
-                ->suffix(' AED')
+                ->suffix(' IDR')
                 ->sortable(),
             TextColumn::make('vat')
                 ->numeric(decimalPlaces: 2)
-                ->suffix(' AED')
+                ->suffix(' IDR')
                 ->sortable(),
         ];
     }

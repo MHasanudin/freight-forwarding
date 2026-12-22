@@ -60,7 +60,7 @@ class RemittanceAdvicesTable
                 ->sortable(),
             TextColumn::make('total')
                 ->numeric(decimalPlaces: 2)
-                ->suffix(' AED')
+                ->suffix(' IDR')
                 ->sortable(),
             TextColumn::make('status')
                 ->searchable()

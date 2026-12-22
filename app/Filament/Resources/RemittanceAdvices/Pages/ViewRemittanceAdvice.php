@@ -138,17 +138,17 @@ class ViewRemittanceAdvice extends ViewRecord
                             }),
                         TextEntry::make('total')
                             ->numeric(decimalPlaces: 2)
-                            ->suffix(' AED')
+                            ->suffix(' IDR')
                             ->default(0),
                         TextEntry::make('total_paid')
                             ->label('Total Paid')
                             ->numeric(decimalPlaces: 2)
-                            ->suffix(' AED')
+                            ->suffix(' IDR')
                             ->default(0),
                         TextEntry::make('total_remaining')
                             ->label('Total Remaining')
                             ->numeric(decimalPlaces: 2)
-                            ->suffix(' AED')
+                            ->suffix(' IDR')
                             ->default(0),
                         ...HasTimestampsAndUsers::timestampsWithUsersInfolist(),
                     ])->columns(3),
