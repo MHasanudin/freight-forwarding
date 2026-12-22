@@ -143,7 +143,7 @@
                         <tr>
                             <td class="muted">Currency</td>
                             <td class="text-right strong">
-                                {{ $company['currency'] ?? 'AED' }}</td>
+                                {{ $company['currency'] ?? 'IDR' }}</td>
                         </tr>
                     </table>
                 </div>
@@ -200,7 +200,7 @@
                                     </td>
                                     <td class="text-right strong">
                                         {{ number_format((float) $payment->amount, 2) }}
-                                        AED</td>
+                                        {{ $company['currency'] ?? 'IDR' }}</td>
                                 </tr>
                             @endforeach
                         </table>
@@ -212,31 +212,31 @@
                     <tr>
                         <td class="label">Subtotal (excl. VAT)</td>
                         <td class="amount">{{ number_format($subtotal, 2) }}
-                            {{ $company['currency'] ?? 'AED' }}</td>
+                            {{ $company['currency'] ?? 'IDR' }}</td>
                     </tr>
                     <tr>
                         <td class="label">VAT</td>
                         <td class="amount">
                             {{ number_format($vat_total ?? ($vatTotal ?? 0), 2) }}
-                            {{ $company['currency'] ?? 'AED' }}</td>
+                            {{ $company['currency'] ?? 'IDR' }}</td>
                     </tr>
                     <tr class="grand">
                         <td class="label strong">Total Payable</td>
                         <td class="amount">{{ number_format($grand_total, 2) }}
-                            {{ $company['currency'] ?? 'AED' }}</td>
+                            {{ $company['currency'] ?? 'IDR' }}</td>
                     </tr>
                     @if ($total_paid > 0)
                         <tr>
                             <td class="label">Paid</td>
                             <td class="amount" style="color: #166534;">-
                                 {{ number_format($total_paid, 2) }}
-                                {{ $company['currency'] ?? 'AED' }}</td>
+                                {{ $company['currency'] ?? 'IDR' }}</td>
                         </tr>
                         <tr>
                             <td class="label strong">Balance Due</td>
                             <td class="amount" style="color: #991b1b;">
                                 {{ number_format($total_remaining, 2) }}
-                                {{ $company['currency'] ?? 'AED' }}</td>
+                                {{ $company['currency'] ?? 'IDR' }}</td>
                         </tr>
                     @endif
                 </table>
