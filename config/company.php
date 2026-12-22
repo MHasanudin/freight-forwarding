@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'name' => env('COMPANY_NAME', 'ACME SHIPPING & LOGISTICS L.L.C'),
-    'legal_name' => env('COMPANY_LEGAL_NAME', 'ACME SHIPPING & LOGISTICS L.L.C'),
+    'name' => env('COMPANY_NAME', 'ESENSIAL GLOBAL FORWARDING'),
+    'legal_name' => env('COMPANY_LEGAL_NAME', 'ESENSIAL GLOBAL FORWARDING'),
     'address' => env('COMPANY_ADDRESS', '123 Logistics Boulevard, Suite 500'),
     'city' => env('COMPANY_CITY', 'Dubai'),
     'country' => env('COMPANY_COUNTRY', 'UAE'),
