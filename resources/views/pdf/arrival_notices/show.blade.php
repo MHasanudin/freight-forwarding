@@ -3,7 +3,7 @@
 @section('content')
     <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 12px;">
         <tr>
-            <td style="background: #0f766e; height: 4px; line-height: 4px;"
+            <td style="background: #0746d3; height: 4px; line-height: 4px;"
                 colspan="2"></td>
         </tr>
     </table>
@@ -213,7 +213,7 @@
                         @endif
                         <tr>
                             <td class="muted strong">ATA (Actual Arrival)</td>
-                            <td class="text-right strong" style="color: #0f766e;">
+                            <td class="text-right strong" style="color: #0746d3;">
                                 {{ $masterBill->ata ? $masterBill->ata->format('d M Y') : 'Pending Arrival' }}
                             </td>
                         </tr>
@@ -371,7 +371,7 @@
                 <td width="60%" valign="top">
                     <p style="margin: 0 0 4px 0;">Yours sincerely,</p>
                     <p class="strong"
-                        style="margin: 0; font-size: 12px; color: #0f766e;">
+                        style="margin: 0; font-size: 12px; color: #0746d3;">
                         {{ $company['name'] }}</p>
                     <p class="muted" style="margin: 2px 0 0 0; font-size: 10px;">
                         Operations &amp; Customer Support Department</p>

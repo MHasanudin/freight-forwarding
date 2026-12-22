@@ -8,7 +8,7 @@
         body {
             font-family: DejaVu Sans, Helvetica, Arial, sans-serif;
             font-size: 11px;
-            color: #1e293b;
+            color: #030829;
             line-height: 1.45;
             margin: 0;
             padding: 0;
@@ -17,24 +17,24 @@
         .brand-name {
             font-size: 18px;
             font-weight: bold;
-            color: #0f172a;
+            color: #00021d;
             margin: 0;
         }
         .brand-meta {
             font-size: 10px;
-            color: #64748b;
+            color: #526079;
             margin-top: 4px;
         }
         .doc-title {
             font-size: 22px;
             font-weight: bold;
-            color: #0f766e;
+            color: #0746d3;
             text-align: right;
             margin: 0;
         }
         .doc-subtitle {
             font-size: 10px;
-            color: #64748b;
+            color: #526079;
             text-align: right;
             margin-top: 4px;
         }
@@ -43,24 +43,24 @@
             font-weight: bold;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: #64748b;
+            color: #526079;
             margin: 0 0 6px 0;
         }
         .panel {
-            border: 1px solid #e2e8f0;
-            background: #f8fafc;
+            border: 1px solid #d9e2f2;
+            background: #f3f6fc;
             padding: 10px 12px;
         }
         .panel p { margin: 0 0 3px 0; }
-        .muted { color: #64748b; }
-        .strong { font-weight: bold; color: #0f172a; }
+        .muted { color: #526079; }
+        .strong { font-weight: bold; color: #00021d; }
         table.data {
             width: 100%;
             border-collapse: collapse;
             margin-top: 14px;
         }
         table.data th {
-            background: #0f766e;
+            background: #0746d3;
             color: #ffffff;
             font-size: 10px;
             text-transform: uppercase;
@@ -69,29 +69,29 @@
             text-align: left;
         }
         table.data td {
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid #d9e2f2;
             padding: 8px 10px;
             vertical-align: top;
         }
-        table.data tr:nth-child(even) td { background: #f8fafc; }
+        table.data tr:nth-child(even) td { background: #f3f6fc; }
         .text-right { text-align: right; }
         .text-center { text-align: center; }
         .totals-table { width: 100%; margin-top: 14px; }
         .totals-table td { padding: 4px 0; }
-        .totals-table .label { color: #64748b; }
+        .totals-table .label { color: #526079; }
         .totals-table .amount { text-align: right; font-weight: bold; }
         .totals-table .grand td {
-            border-top: 2px solid #0f766e;
+            border-top: 2px solid #0746d3;
             padding-top: 8px;
             font-size: 13px;
-            color: #0f766e;
+            color: #0746d3;
         }
         .footer {
             margin-top: 24px;
             padding-top: 10px;
-            border-top: 1px solid #e2e8f0;
+            border-top: 1px solid #d9e2f2;
             font-size: 9px;
-            color: #94a3b8;
+            color: #526079;
             text-align: center;
         }
         .badge {
@@ -100,7 +100,7 @@
             border-radius: 10px;
             font-size: 9px;
             font-weight: bold;
-            background: #e2e8f0;
+            background: #d9e2f2;
             color: #334155;
         }
         .badge-success { background: #dcfce7; color: #166534; }

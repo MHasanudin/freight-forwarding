@@ -3,7 +3,7 @@
 @section('content')
     <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 12px;">
         <tr>
-            <td style="background: #0f766e; height: 4px; line-height: 4px;"
+            <td style="background: #0746d3; height: 4px; line-height: 4px;"
                 colspan="2"></td>
         </tr>
     </table>

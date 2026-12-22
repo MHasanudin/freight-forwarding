@@ -7,7 +7,7 @@
 
     <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 12px;">
         <tr>
-            <td style="background: #0f766e; height: 4px; line-height: 4px;"
+            <td style="background: #0746d3; height: 4px; line-height: 4px;"
                 colspan="2"></td>
         </tr>
     </table>
@@ -76,7 +76,7 @@
                         <p class="muted">Carrier Code: {{ $carrier->code }}</p>
                     @endif
                     @if ($carrier?->account_number)
-                        <p class="strong" style="margin-top: 4px; color: #0f766e;">
+                        <p class="strong" style="margin-top: 4px; color: #0746d3;">
                             Account Number (Bank Code):
                             {{ $carrier->account_number }}</p>
                     @endif
