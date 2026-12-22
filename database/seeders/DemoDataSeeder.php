@@ -89,19 +89,10 @@ class DemoDataSeeder extends Seeder
         ]);
 
         Currency::create([
-            'name' => 'UAE Dirham',
-            'code' => 'AED',
+            'name' => 'Indonesian Rupiah',
+            'code' => 'IDR',
             'exchange_rate' => 1.000,
             'default' => true,
-            'created_by' => $userId,
-            'updated_by' => $userId,
-        ]);
-
-        Currency::create([
-            'name' => 'US Dollar',
-            'code' => 'USD',
-            'exchange_rate' => 3.673,
-            'default' => false,
             'created_by' => $userId,
             'updated_by' => $userId,
         ]);

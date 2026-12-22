@@ -10,7 +10,7 @@ return [
     'email' => env('COMPANY_EMAIL', 'info@acmelogistics.example.com'),
     'website' => env('COMPANY_WEBSITE', 'https://acmelogistics.example.com'),
     'trn' => env('COMPANY_TRN', '100000000000003'),
-    'currency' => env('COMPANY_CURRENCY', 'AED'),
+    'currency' => env('COMPANY_CURRENCY', 'IDR'),
     'remittance_advice_email' => env('REMITTANCE_ADVICE_EMAIL', env('REMITTANCE_INVOICE_EMAIL', env('PAYABLE_INVOICE_EMAIL', 'accounts@acmelogistics.example.com'))),
     'remittance_invoice_email' => env('REMITTANCE_INVOICE_EMAIL', env('REMITTANCE_ADVICE_EMAIL', env('PAYABLE_INVOICE_EMAIL', 'accounts@acmelogistics.example.com'))),
     'payable_invoice_email' => env('PAYABLE_INVOICE_EMAIL', env('REMITTANCE_ADVICE_EMAIL', 'accounts@acmelogistics.example.com')),
